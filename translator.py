@@ -333,27 +333,3 @@ if __name__ == '__main__':
         translator.cli()
 
 
-# -- IMPROVEMENTS --
-
-# TODO: No checking if languages are supported.
-# TODO: No cleanup of model resources.
-# TODO: No session management.
-# TODO: API key stored in environment for entire session. Fix this.
-# TODO: No validation of API key format.
-# TODO: Consider more secure storage options.
-# TODO: Use logging library.
-# TODO: Add \history command.
-# TODO: Add \help command.
-# TODO: Allow quitting on EOF (Ctrl+D) gracefully.
-
-# -- TESTING --
-
-# TODO: Unit tests for Translator
-# TODO: CLI command testing
-# TODO: Error condition testing
-# TODO: Configuration validation testing
-
-# -- PERFORMANCE --
-
-# TODO: Cache recent translations
-# TODO: Use async for better responsiveness in CLI mode
